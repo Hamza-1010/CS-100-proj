@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+.vscode/
+*.txt
+!sample_output.txt
