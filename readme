@@ -6,7 +6,7 @@ Points to note :
 
 Overview of the functions used in the program:
 1. AI_animate 1 and 2 does sliding and typing animations 
-2. generate map creates the combined pixel map of LUMS 
+2. generate map creates the compact pixel map of LUMS (118 columns wide so it fits a command prompt) and colours the route on it: green is the start, yellow the steps, red the end 
 3. minimum distance function to find the nearest univisted node so the algo can traverse the graph 
-4. Dijkstra's function to find the shortest route and output the minimum cost to go from one node to another 
+4. Dijkstra's function to find the route with the fewest hops from one node to another (every connection counts as 1 hop) and output the hops, the total distance in metres and the places on the route 
 5. save function to save the route in a txt file and along with a current date and time the journey was taken on
